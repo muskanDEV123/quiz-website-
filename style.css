@@ -1,0 +1,219 @@
+ /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* GLOBAL BACKGROUND */
+body {
+    
+    background: url("background\ image.jpg") no-repeat center center/cover; /* Your image */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-image: auto;
+    background-size: cover;
+}
+
+/* Top Right Login / Signup Buttons */
+.auth-buttons {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 20;
+    display: flex;
+    gap: 10px;
+}
+
+.auth-buttons button {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: 0.2s;
+}
+
+.auth-buttons button:hover {
+    transform: translateY(-2px);
+}
+
+/* MAIN QUIZ CARD */
+.quiz-container, 
+.login-container, 
+.signup-container, 
+.results-container, 
+.home-container {
+    width: 100%;
+    max-width: 850px;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    text-align: center;
+    backdrop-filter: blur(4px);
+    margin-top: 80px;
+}
+
+/* HEADERS */
+.quiz-container h1, 
+.login-container h1,
+.signup-container h1,
+.results-container h1,
+.home-container h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #1f1f1f;
+}
+
+/* QUESTIONS */
+#question-container {
+    margin: 20px 0;
+    text-align: left;
+}
+
+#question {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* OPTIONS GRID */
+#options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.option {
+    padding: 14px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    background: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover {
+    background: #edf5ff;
+    border-color: #5a8dee;
+}
+
+/* FOOTER BUTTONS */
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+footer button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#prev-btn {
+    background: #ddd;
+}
+
+#next-btn {
+    background: #5a8dee;
+    color: white;
+}
+
+#submit-btn {
+    background: #27ae60;
+    color: white;
+}
+
+footer button:hover {
+    transform: translateY(-2px);
+}
+
+/* LOGIN / SIGNUP FORM */
+.login-form, .signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+.login-form input,
+.signup-form input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+.login-form input:focus,
+.signup-form input:focus {
+    border-color: #5a8dee;
+}
+
+.login-btn, .signup-btn {
+    margin-top: 10px;
+    background: #5a8dee;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login-btn:hover,
+.signup-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* RESULTS PAGE */
+.results-container p,
+.home-container p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.results-container a {
+    text-decoration: none;
+    color: white;
+}
+
+.results-container button {
+    background: #27ae60;
+    padding: 12px 20px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.results-container button:hover {
+    transform: translateY(-2px);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    #options {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-container,
+    .login-container,
+    .signup-container,
+    .results-container {
+        margin: 20px;
+    }
+}
+

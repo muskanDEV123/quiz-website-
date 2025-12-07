@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css"> <!-- Link your CSS file -->
+</head>
+<body>
+    <!-- Log In and Sign Up Buttons -->
+    <div class="auth-buttons">
+        <button id="login-btn" onclick="location.href='login.html';">Log In</button>
+        <button id="signup-btn" onclick="location.href='signup.html';">Sign Up</button>
+    </div>
+
+    <div class="quiz-container">
+        <header>
+            <h1>Welcome to the Quiz Game</h1>
+        </header>
+        <div id="question-container">
+            <p id="question">This is a sample question?</p>
+            <div id="options">
+                <button class="option">Option A</button>
+                <button class="option">Option B</button>
+                <button class="option">Option C</button>
+                <button class="option">Option D</button>
+            </div>
+        </div>
+        <footer>
+            <button id="prev-btn">Previous</button>
+            <button id="next-btn">Next</button>
+            <button id="submit-btn">Submit</button>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

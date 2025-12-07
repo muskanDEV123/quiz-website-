@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Results</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="result.js"></script> <!-- Link to the JavaScript file for results -->
+</head>
+<body>
+    <div class="home-container">
+        <h1>Quiz Completed!</h1>
+        <p>Your results are ready.</p>
+        
+        <!-- User Info Section (same as first page) -->
+        <div class="user-info">
+            <p id="user-id"></p> <!-- This will display the username -->
+        </div>
+        
+        <!-- Results Section -->
+       <!--- <div class="results-container">
+            <h1>Quiz Completed!</h1>
+            <p id="score"></p>
+            <button onclick="index.html">Back to Home</button>-->
+            
+        </div>
+        <div class="results-container">
+            <h1>Quiz Completed!</h1>
+            <p id="score"></p>
+            <button><a href="index.html">Restart Quiz</a></button>
+
+    <script>
+        // Get the score from the URL parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const score = urlParams.get('score');
+        const total = urlParams.get('total');
+
+        // Display the score
+        document.getElementById("score").textContent = `Your Score: ${score} / ${total}`;
+    </script>
+</body>
+</html>
+
